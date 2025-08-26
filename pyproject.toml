@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-surveillance"
+version = "0.1.0"
+description = "AI Surveillance System for abandoned objects & unusual activities"
+authors = [
+    { name="Sagar Thapliyal", email="sagarthapliyal24@gmail.com" }
+]
+dependencies = [
+    "tensorboard==2.20.0",
+    "ultralytics",
+    "opencv-python",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "Cython==3.1.3",
+    "streamlit==1.48.1",
+    "streamlit-carousel==1.1.2",
+    "gdown==5.2.0",
+    "loguru==0.7.3",
+    "pydantic==2.11.7",
+    "fastapi==0.116.1",
+    "uvicorn==0.35.0",
+    "open-clip-torch",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

@@ -1,0 +1,20 @@
+timestamp_s, timestamp_hhmmss, frame_idx, luggage_id                          , bbox_x1, bbox_y1, bbox_x2, bbox_y2, img_path
+     52.052, 0:00:52.052     ,      1559, 0e0e2d97-0543-40f3-9f58-7dbf7fc067ea,     161,     186,     251,     244, E:\AI Surveillance System for Honeywell Hackathon\outputs\abandoned_0-00-52.052_0e0e2d97.jpg
+     52.052, 0:00:52.052     ,      1559, 74e4bc54-7ee6-449d-ba85-089ef8258c20,     161,     186,     251,     244, outputs\abandoned_0-00-52.052_74e4bc54.jpg
+     62.062, 0:01:02.062     ,      1859, 74e4bc54-7ee6-449d-ba85-089ef8258c20,     162,     186,     251,     244, outputs\abandoned_0-01-02.062_74e4bc54.jpg
+     72.072, 0:01:12.072     ,      2159, 74e4bc54-7ee6-449d-ba85-089ef8258c20,     161,     186,     251,     244, outputs\abandoned_0-01-12.072_74e4bc54.jpg
+     52.019, 0:00:52.018     ,      1558, f63eb5d0-84ca-4d7b-a06d-c5c14028730b,     161,     186,     251,     244, outputs\abandoned_0-00-52.018_f63eb5d0.jpg
+     62.029, 0:01:02.028     ,      1858, f63eb5d0-84ca-4d7b-a06d-c5c14028730b,     162,     186,     251,     244, outputs\abandoned_0-01-02.028_f63eb5d0.jpg
+     72.039, 0:01:12.038     ,      2158, f63eb5d0-84ca-4d7b-a06d-c5c14028730b,     161,     186,     251,     244, outputs\abandoned_0-01-12.038_f63eb5d0.jpg
+     52.019, 0:00:52.018     ,      1558, 6e8f18d5-44d4-47cf-a71c-ca0ed4a9361d,     161,     186,     251,     244, outputs\abandoned_0-00-52.018_6e8f18d5.jpg
+     62.029, 0:01:02.028     ,      1858, 6e8f18d5-44d4-47cf-a71c-ca0ed4a9361d,     162,     186,     251,     244, outputs\abandoned_0-01-02.028_6e8f18d5.jpg
+     72.039, 0:01:12.038     ,      2158, 6e8f18d5-44d4-47cf-a71c-ca0ed4a9361d,     161,     186,     251,     244, outputs\abandoned_0-01-12.038_6e8f18d5.jpg
+     52.019, 0:00:52.018     ,      1558, cedf99f6-ef4d-4f52-bb67-55430b9b6e9d,     161,     186,     251,     244, outputs\abandoned_0-00-52.018_cedf99f6.jpg
+     62.029, 0:01:02.028     ,      1858, cedf99f6-ef4d-4f52-bb67-55430b9b6e9d,     162,     186,     251,     244, outputs\abandoned_0-01-02.028_cedf99f6.jpg
+     72.039, 0:01:12.038     ,      2158, cedf99f6-ef4d-4f52-bb67-55430b9b6e9d,     161,     186,     251,     244, outputs\abandoned_0-01-12.038_cedf99f6.jpg
+     22.475, 0:00:22.474     ,       674, 062f904e-c24b-4f37-b84b-e605e02f22bd,     162,     186,     251,     244, outputs\abandoned_0-00-22.474_062f904e.jpg
+     32.485, 0:00:32.484     ,       974, 062f904e-c24b-4f37-b84b-e605e02f22bd,     161,     186,     251,     244, outputs\abandoned_0-00-32.484_062f904e.jpg
+     22.475, 0:00:22.474     ,       674, 305a6c28-4c57-4667-a3ba-7e95eb298d6b,     162,     186,     251,     244, outputs\abandoned_0-00-22.474_305a6c28.jpg
+     32.485, 0:00:32.484     ,       974, 305a6c28-4c57-4667-a3ba-7e95eb298d6b,     161,     186,     251,     244, outputs\abandoned_0-00-32.484_305a6c28.jpg
+     22.475, 0:00:22.474     ,       674, 11166f59-cba7-4dce-8f4c-d6d6a3227be2,     162,     186,     251,     244, outputs\abandoned_0-00-22.474_11166f59.jpg
+     32.485, 0:00:32.484     ,       974, 11166f59-cba7-4dce-8f4c-d6d6a3227be2,     161,     186,     251,     244, outputs\abandoned_0-00-32.484_11166f59.jpg
